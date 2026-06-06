@@ -1,0 +1,8 @@
+interface:
+
+  display_name: "Malaysian Microbiology Revision"
+
+  short_description: "Revise manuscripts for Malaysian Journal of Microbiology"
+
+  default_prompt: "Revise this manuscript for Malaysian Journal of Microbiology."
+
